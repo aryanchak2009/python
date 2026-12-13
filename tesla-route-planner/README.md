@@ -26,7 +26,12 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Then open **http://localhost:5000** in your browser.
+Then open **http://localhost:5001** in your browser.
+
+(Port 5001, not 5000 — on macOS, port 5000 is used by AirPlay Receiver,
+which returns a confusing "Access to localhost was denied / HTTP ERROR
+403" if you hit it in a browser. You can override the port with
+`PORT=5050 python app.py` if 5001 is also taken.)
 
 Type a source and destination (city, address, or zip code — anything
 Nominatim can resolve) and click **Plan Route**. The map draws the route,

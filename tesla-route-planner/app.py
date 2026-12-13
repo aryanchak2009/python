@@ -189,4 +189,7 @@ def plan():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=5000)
+    # Port 5000 clashes with macOS AirPlay Receiver (it also returns a 403
+    # for any browser request), so default to 5001 instead.
+    port = int(os.environ.get("PORT", 5001))
+    app.run(debug=True, port=port)
