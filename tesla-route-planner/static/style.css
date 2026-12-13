@@ -1,0 +1,142 @@
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1a1a1a;
+}
+
+body {
+  display: flex;
+}
+
+#sidebar {
+  width: 340px;
+  flex-shrink: 0;
+  padding: 20px;
+  overflow-y: auto;
+  background: #fafafa;
+  border-right: 1px solid #e0e0e0;
+}
+
+#map {
+  flex: 1;
+  height: 100vh;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0 0 16px;
+}
+
+form label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+  margin-top: 12px;
+}
+
+form input {
+  width: 100%;
+  padding: 9px 10px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button#plan-btn {
+  width: 100%;
+  margin-top: 16px;
+  padding: 10px;
+  background: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button#plan-btn:disabled {
+  background: #999;
+  cursor: wait;
+}
+
+#status {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #a00;
+  min-height: 1em;
+}
+
+.hidden { display: none; }
+
+#summary {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  padding: 12px 0;
+  border-top: 1px solid #e0e0e0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+#summary .stat {
+  text-align: center;
+  flex: 1;
+}
+
+#summary .stat span {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+#summary .stat label {
+  font-size: 11px;
+  color: #777;
+  text-transform: uppercase;
+}
+
+#charger-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+#charger-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 13px;
+}
+
+#charger-list li .mile {
+  display: inline-block;
+  min-width: 48px;
+  color: #cc0000;
+  font-weight: 700;
+}
+
+#charger-list li .name {
+  font-weight: 600;
+}
+
+#charger-list li .addr {
+  color: #777;
+  font-size: 12px;
+}
+
+#charger-list li .fallback-note {
+  color: #a66;
+  font-size: 11px;
+  font-style: italic;
+}
+
+.tesla-marker {
+  font-size: 20px;
+  text-align: center;
+  line-height: 28px;
+  filter: drop-shadow(0 0 2px white) drop-shadow(0 0 2px white);
+}
